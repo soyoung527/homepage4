@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java Girl Developer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffe4ef;
+  color: #713c58;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #e75b9b;
+}
+
+.menu-btn {
+  background: #ed80b1;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+nav {
+  display: none;
+  background: white;
+  margin: 0 8%;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #e9a9c5;
+}
+
+nav.show {
+  display: block;
+}
+
+nav a {
+  display: block;
+  padding: 12px;
+  color: #a64c79;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ed5297;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #df5795;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.highlight {
+  color: #d83e89;
+  font-weight: bold;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px 8%;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 5px 15px #eac1d3;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card h2 {
+  color: #e45d9c;
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #b46a8d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">♡ Java Girl</div>
+
+  <button class="menu-btn" onclick="toggleMenu()">
+    ☰ MENU
+  </button>
+</header>
+
+<nav id="menu">
+  <a href="#home">🏠 Home</a>
+  <a href="#java">💻 Java Study</a>
+  <a href="#global">🌍 Global Dream</a>
+  <a href="#health">🌸 Healthy Life</a>
+  <a href="#goal">✨ My Goals</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Hello, World! ♡</h1>
+  <p>
+    I'm a <span class="highlight">17-year-old Girl Developer</span><br>
+    Passionate about Java Programming.<br>
+    Dreaming of becoming a Global Developer! 🌍
+  </p>
+</section>
+
+<section class="container">
+
+  <div class="card" id="java">
+    <h2>💻 Java World</h2>
+    <p>
+      Java is my favorite language!<br>
+      Learning programming and creating
+      amazing projects.
+    </p>
+  </div>
+
+  <div class="card" id="global">
+    <h2>🌍 Global Dream</h2>
+    <p>
+      Sharing my coding journey
+      with developers around the world.
+      My dream has no limits!
+    </p>
+  </div>
+
+  <div class="card" id="health">
+    <h2>🌸 Healthy Life</h2>
+    <p>
+      Building healthy habits through
+      exercise, balanced meals
+      and enough sleep.
+    </p>
+  </div>
+
+  <div class="card" id="goal">
+    <h2>✨ My Goals</h2>
+    <p>
+      ✔ Become a Java Developer<br>
+      ✔ Build my own projects<br>
+      ✔ Improve my English<br>
+      ✔ Connect with global developers
+    </p>
+  </div>
+
+</section>
+
+<footer>
+  Made with ♡ by Java Girl Developer<br>
+  Code. Create. Inspire.
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("menu")
+    .classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
